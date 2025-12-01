@@ -1,0 +1,7 @@
+<vaadin-button (click)="abrirDialogo()">Púlsame</vaadin-button>
+
+<vaadin-confirm-dialog header="Confirmación" message="¿Estás seguro?"
+confirm-text="Sí" cancel-button-visible cancel-text="No" (confirm)="onConfirm()"
+(cancel)="onCancel()" [opened]="opened" #dialog>
+</vaadin-confirm-dialog>
+
